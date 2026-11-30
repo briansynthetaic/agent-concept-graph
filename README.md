@@ -4,7 +4,7 @@ Ask an agent to map a conversation, explain a codebase, or sketch a system desig
 
 ![Concept Graph showing how Git stores history](docs/screenshot.png)
 
-## Install the skill on Linux or a remote Mac
+## Install the skill on a Mac or Remote Linux
 
 Paste this prompt into the **agent chat on the machine where you want the skill installed**. On a Linux server, that can be the agent running in your SSH session.
 
